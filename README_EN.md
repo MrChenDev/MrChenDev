@@ -56,22 +56,15 @@ I hope to keep building a personal portfolio that connects technology, visual ex
 
 <div align="center">
 
-### Languages & Core
-
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,ts,python" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,ts,python,html,css,vue,react,nodejs,spring,mysql,redis,linux,nginx,docker,git,github,vscode" />
 </p>
 
-### Frontend & Backend
-
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,vue,react,nodejs,spring,mysql,redis" />
-</p>
-
-### System & Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,nginx,docker,git,github,vscode" />
+  <img src="https://img.shields.io/badge/HarmonyOS-000000?style=flat&logo=huawei&logoColor=white" />
+  <img src="https://img.shields.io/badge/ArkTS-007ACC?style=flat" />
+  <img src="https://img.shields.io/badge/Embedded%20Software-4B5563?style=flat" />
+  <img src="https://img.shields.io/badge/AIoT-7B61FF?style=flat" />
 </p>
 
 </div>
@@ -80,106 +73,44 @@ I hope to keep building a personal portfolio that connects technology, visual ex
 
 ## 🚀 Current Focus
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3>📱 HarmonyOS</h3>
-      <p>HarmonyOS application development, ArkTS, cross-device experiences and ecosystem practice.</p>
-    </td>
-    <td width="50%">
-      <h3>🤖 AIoT Solutions</h3>
-      <p>Artificial intelligence and IoT scenarios, software-hardware collaboration, smart devices and industry solutions.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>🔧 Embedded Software</h3>
-      <p>C/C++, IoT devices, embedded systems and software-hardware collaboration.</p>
-    </td>
-    <td width="50%">
-      <h3>🐧 Linux</h3>
-      <p>Linux environments, server deployment, Nginx, project maintenance and automation.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>🌐 Web Full-stack</h3>
-      <p>Frontend and backend development, admin systems, APIs, databases and engineering workflows.</p>
-    </td>
-    <td width="50%">
-      <h3>🌉 Greater Bay Area Cultural Tourism</h3>
-      <p>Cultural tourism project R&D in the Guangdong-Hong Kong-Macao Greater Bay Area, connecting technology, culture, tourism and digital experiences.</p>
-    </td>
-  </tr>
-</table>
+- 📱 **HarmonyOS**: HarmonyOS application development, ArkTS, cross-device experiences and ecosystem practice
+- 🤖 **AIoT Solutions**: AIoT, smart devices, software-hardware collaboration and industry solutions
+- 🔧 **Embedded Software**: C/C++, embedded systems, IoT devices and low-level development
+- 🐧 **Linux**: Server deployment, Nginx, project maintenance, environment setup and automation
+- 🌐 **Web Full-stack**: Frontend and backend development, admin systems, APIs, databases and engineering workflows
+- 🌉 **Greater Bay Area Cultural Tourism**: Cultural tourism project R&D and digital experience exploration in the Guangdong-Hong Kong-Macao Greater Bay Area
 
 ---
 
 ## 🧭 Entrepreneurship & Project Direction
 
-<div align="center">
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3>🚀 Young Entrepreneur / CEO</h3>
-      <p>Exploring technology productization through a one-person company, covering the full loop from ideas, development and deployment to operation and maintenance.</p>
-    </td>
-    <td width="50%">
-      <h3>📱 HarmonyOS + AIoT</h3>
-      <p>Building practical solutions around HarmonyOS, AIoT, embedded devices and industry applications.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>🌱 Open-source Learning Community</h3>
-      <p>Creating technical tutorials, project-based learning content, development experience notes and open-source resources for developer growth.</p>
-    </td>
-    <td width="50%">
-      <h3>🌉 Greater Bay Area Cultural Tourism R&D</h3>
-      <p>Exploring new forms of digital cultural tourism projects based on the Guangdong-Hong Kong-Macao Greater Bay Area.</p>
-    </td>
-  </tr>
-</table>
-
-</div>
+| Direction | Description |
+|---|---|
+| 🚀 **Young Entrepreneur / CEO** | Exploring technology productization through a one-person company, covering the full loop from ideas, development and deployment to operation and maintenance. |
+| 📱 **HarmonyOS + AIoT** | Building practical solutions around HarmonyOS, AIoT, embedded devices and industry applications. |
+| 🌱 **Open-source Learning Community** | Creating technical tutorials, project-based learning content, development experience notes and open-source resources for developer growth. |
+| 🌉 **Greater Bay Area Cultural Tourism R&D** | Exploring new forms of digital cultural tourism projects based on the Guangdong-Hong Kong-Macao Greater Bay Area. |
 
 ---
 
 ## 🎧 Beyond Code
 
-<table>
-  <tr>
-    <td width="33%" align="center">
-      <h3>📷 Landscape Photography</h3>
-      <p>Capturing light, cities, nature and moments from different journeys.</p>
-    </td>
-    <td width="33%" align="center">
-      <h3>🎼 Music Composition</h3>
-      <p>Exploring melodies, lyrics and emotional expression through music.</p>
-    </td>
-    <td width="33%" align="center">
-      <h3>🎛️ Music Production</h3>
-      <p>Learning arrangement, mixing and sound design.</p>
-    </td>
-  </tr>
-</table>
+📷 **Landscape Photography** · 🎼 **Music Composition** · 🎛️ **Music Production**
+
+I enjoy capturing light, cities, nature and travel moments, while also exploring melodies, arrangements and sound design.  
+Technology, visual expression and music are three creative directions I hope to keep building over time.
 
 ---
 
 ## 📌 Project Directions
 
-I plan to keep building and documenting projects around:
+I plan to keep building and documenting:
 
-- HarmonyOS application development
-- HarmonyOS + AIoT solution exploration
-- Embedded software and IoT projects
-- Linux server deployment and maintenance notes
-- Web full-stack admin systems
-- Practical developer tools and automation scripts
-- Open-source technology learning community projects
-- Digital cultural tourism project R&D in the Guangdong-Hong Kong-Macao Greater Bay Area
-- Personal works related to technology, photography and music
+- HarmonyOS applications and **HarmonyOS + AIoT** solution exploration
+- Embedded software, IoT devices and Linux deployment practices
+- Web full-stack admin systems, APIs and engineering projects
+- Open-source learning community content and practical developer tools
+- Digital cultural tourism projects in the Greater Bay Area and personal creative works
 
 ---
 
